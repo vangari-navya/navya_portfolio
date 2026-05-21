@@ -30,7 +30,7 @@ export default function Hero() {
         <div className="absolute bottom-[10%] right-[10%] w-[40%] h-[40%] rounded-full bg-cyan-600/20 blur-[120px]" />
         
         {/* Subtle grid pattern */}
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-30 mix-blend-overlay" />
+        <div className="absolute inset-0 bg-[url('/noise.svg')] opacity-30 mix-blend-overlay" />
       </motion.div>
 
       <div className="container mx-auto px-6 relative z-10 flex flex-col items-center text-center">

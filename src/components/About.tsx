@@ -66,7 +66,7 @@ export default function About() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10 pointer-events-none" />
               {/* Overlay noise for texture */}
-              <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-30 mix-blend-overlay z-20 pointer-events-none" />
+              <div className="absolute inset-0 bg-[url('/noise.svg')] opacity-30 mix-blend-overlay z-20 pointer-events-none" />
               
               {/* Futuristic Corner Accents */}
               <div className="absolute top-6 left-6 w-16 h-16 border-t-4 border-l-4 border-indigo-400/50 rounded-tl-xl" />

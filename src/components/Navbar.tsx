@@ -84,7 +84,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass border-t border-white/10 absolute top-full left-0 w-full overflow-hidden"
+            className="md:hidden bg-black/95 backdrop-blur-xl border-t border-white/10 absolute top-full left-0 w-full max-h-[calc(100vh-80px)] overflow-y-auto shadow-2xl"
           >
             <div className="flex flex-col p-6 gap-4">
               {NAV_LINKS.map((link) => (
